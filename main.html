@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my protfolio</title>
+    <style>
+        * {
+            font-family: monospace;
+        }
+
+        body {
+            margin: 0;
+            font-size: 15px;
+            background-color: rgb(4, 4, 161);
+
+
+        }
+
+        header {
+
+            height: 100vh;
+            color: white;
+
+            background-color: darkgreen;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        h1 {
+            font-size: 50px;
+            color: black;
+
+        }
+
+        header h1 {
+            text-align: center;
+            color: whitesmoke;
+
+        }
+
+
+        .button {
+            margin: 10px;
+            height: 40px;
+            width: 140px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .button:hover {
+            color: white;
+            background-color: black;
+        }
+
+
+        img {
+            height: 200px;
+        }
+
+        main {
+            padding: 20px;
+
+        }
+
+        section {
+            height: 100vh;
+            border: 1px solid white;
+            border-radius: 10 px;
+            margin-bottom: 20px;
+            padding: 6px;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        form div {
+            margin: 5px;
+        }
+
+        .submit {
+            height: 40px;
+            width: 140px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            color: brown;
+            background-color: yellow;
+        }
+
+        .submit:hover {
+            color: black;
+            background-color: rgb(240, 234, 234);
+        }
+
+        input {
+            border-radius: 5px;
+            border: 1px solid brown;
+            height: 25px
+        }
+
+        .fixedbutton {
+            position: fixed;
+            bottom: 10px;
+            right: 10px;
+            height: 70px;
+            width: 70px;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            color: brown;
+            background-color: cyan;
+        }
+
+        footer {
+            height: 124px;
+            background-color: black;
+            color: beige;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1> welcome to my portfolio</h1>
+        <div>
+            <a href="#about">
+                <button class="button"> about</button>
+            </a>
+            <a href="#skills">
+                <button class="button">skills</button>
+            </a><a href="#projects">
+                <button class="button">projects</button>
+            </a><a href="#contact">
+                <button class="button">contact</button>
+            </a>
+        </div>
+    </header>
+    <main>
+        <section id="about">
+            <h1> paul prakash</h1>
+            
+            <br>
+            
+
+            <p> iam a passinate web devolper with a focus on frontend</p>
+            <p> iam a currently<br> a btech student cse aiml branch</p>
+            <P> you can <em> code with me</em></P>
+            <P><strong>click here</strong> </P>
+
+        </section>
+        <section id="skills">
+            <h1>my skills</h1>
+            <ol>
+                <li> python basics</li>
+                <li> html basics</li>
+                <li> css basics</li>
+                <li> java scirpt basics</li>
+            </ol>
+
+        </section>
+        <section id="projects">
+            <h1> my projects</h1>
+            <table border="1">
+                <tr>
+                    <th>projects</th>
+                    <th> description</th>
+                </tr>
+                <tr>
+                    <td> protofolio website</td>
+                    <td> i have learnt the python by using the you tube vidoes of the code with mosh</td>
+                </tr>
+                <tr>
+                    <td> python simple calculator</td>
+                    <td> i have learnt a simple python calculator</td>
+                </tr>
+            </table>
+
+        </section>
+        <section id="contact">
+            <h1>contact me</h1>
+            <br>
+            <P> feel with to get contanct with me</P>
+            <form>
+                <div>
+                    <label for="name">name</label>
+                    <input type="text">
+                </div>
+                <div>
+                    <label for="email">email</label>
+                    <input type="email" required>
+                </div>
+                <div>
+                    <label> choose your gender</label>
+                    <input type="radio" id="male radio" value="male">
+                    <label for="male radio"> male</label>
+
+                    <input type="radio" id="female radio" value="female">
+                    <label for="female radio"> female</label>
+                </div>
+                </div>
+                <label>select your interst:</label>
+
+
+
+
+                <input type="checkbox" id="coding" value="javascript">
+                <label for="coding">coding</label>
+
+                <input type="checkbox" id="reading" value="reading">
+                <label for="reading">reading</label>
+                </div>
+                <div>
+                    <label for="bio"> bio(up to 200 characters):</label>
+                    <input type="text">
+                </div>
+
+                <button class="fixedbutton">top</button>
+                <button type="submit" class="submit"> submit</button>
+
+                <button type="reset">reset</button>
+            </form>
+        </section>
+    </main>
+    <a href="">
+        <button class="fixedbutton">top</button>
+    </a>
+
+    <footer>
+        2025 my portfolio
+
+
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
